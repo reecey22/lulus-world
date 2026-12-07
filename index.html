@@ -39,7 +39,14 @@
       </div>
       <div class="hero-photo">
         <div class="frame">
-          <img class="lulu-photo" src="images/lulu-braids.jpg" alt="Lulu smiling in her royal blue hoodie, with a blue braid in her hair" width="720" height="960">
+          <div class="lulu-photo" data-slideshow>
+            <img src="images/lulu-1.jpg" alt="Lulu smiling with her arms crossed" width="720" height="960" class="on">
+            <img src="images/lulu-2.jpg" alt="Lulu winking and making a peace sign" width="720" height="960" loading="lazy">
+            <img src="images/lulu-3.jpg" alt="Lulu blowing a kiss with her hands under her chin" width="720" height="960" loading="lazy">
+            <img src="images/lulu-4.jpg" alt="Lulu kicking up one foot and making two peace signs" width="720" height="960" loading="lazy">
+            <img src="images/lulu-5.jpg" alt="Lulu with her hands in her pockets, smiling" width="720" height="960" loading="lazy">
+            <img src="images/lulu-6.jpg" alt="Lulu crouching with her chin on her hand" width="720" height="960" loading="lazy">
+          </div>
           <svg width="88" height="88" viewBox="0 0 64 64" aria-hidden="true" focusable="false" style="position: absolute; top: -18px; right: -14px;"><g transform="translate(32 32)"><ellipse cx="0" cy="-15" rx="10" ry="15" fill="#FFD86B" transform="rotate(0)"></ellipse><ellipse cx="0" cy="-15" rx="10" ry="15" fill="#FFD86B" transform="rotate(72)"></ellipse><ellipse cx="0" cy="-15" rx="10" ry="15" fill="#FFD86B" transform="rotate(144)"></ellipse><ellipse cx="0" cy="-15" rx="10" ry="15" fill="#FFD86B" transform="rotate(216)"></ellipse><ellipse cx="0" cy="-15" rx="10" ry="15" fill="#FFD86B" transform="rotate(288)"></ellipse><circle r="6" fill="#44DDF1"></circle></g></svg>
         </div>
       </div>
@@ -130,6 +137,18 @@
     Made by Lulu, under the island stars
   </div>
 </footer>
+<script>
+  (function () {
+    var box = document.querySelector('[data-slideshow]');
+    if (!box) return;
+    var pics = box.querySelectorAll('img'), i = 0;
+    setInterval(function () {
+      pics[i].classList.remove('on');
+      i = (i + 1) % pics.length;
+      pics[i].classList.add('on');
+    }, 2000);
+  })();
+</script>
 <script src="js/pua.js?v=4" defer></script>
 </body>
 </html>

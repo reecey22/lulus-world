@@ -115,7 +115,10 @@ h1, h2, h3 { text-wrap: balance; }
 .sky .photo-spot { background: #2C3478; border: 8px solid var(--hibiscus); color: var(--white); border-radius: 160px / 120px; min-height: 380px; }
 .sky .photo-spot small { color: var(--mist); }
 .hero-photo .photo-spot { border-color: #44DDF1; }
-.lulu-photo { display: block; width: 100%; height: auto; border: 8px solid #44DDF1; border-radius: 160px / 120px; box-shadow: 0 16px 36px rgba(14,18,51,0.45); }
+.lulu-photo { position: relative; width: 100%; aspect-ratio: 3 / 4; overflow: hidden; background: #3F86E8; border: 8px solid #44DDF1; border-radius: 160px / 120px; box-shadow: 0 16px 36px rgba(14,18,51,0.45); }
+.lulu-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.5s ease; }
+.lulu-photo img.on { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .lulu-photo img { transition: none; } }
 .photo-spot.video { aspect-ratio: 16 / 9; min-height: 0; max-width: 100%; }
 
 /* ---------- Sand sections ---------- */
