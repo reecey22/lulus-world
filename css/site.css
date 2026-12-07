@@ -115,6 +115,7 @@ h1, h2, h3 { text-wrap: balance; }
 .sky .photo-spot { background: #2C3478; border: 8px solid var(--hibiscus); color: var(--white); border-radius: 160px / 120px; min-height: 380px; }
 .sky .photo-spot small { color: var(--mist); }
 .hero-photo .photo-spot { border-color: #44DDF1; }
+.lulu-photo { display: block; width: 100%; height: auto; border: 8px solid #44DDF1; border-radius: 160px / 120px; box-shadow: 0 16px 36px rgba(14,18,51,0.45); }
 .photo-spot.video { aspect-ratio: 16 / 9; min-height: 0; max-width: 100%; }
 
 /* ---------- Sand sections ---------- */
